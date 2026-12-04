@@ -1,3 +1,4 @@
+![Bot de Discord](image.png)
 # Bot da Família — Recrutamento e MIG
 
 Bot de Discord em Python (discord.py 2.6+), 100% slash commands, painéis em Components V2
